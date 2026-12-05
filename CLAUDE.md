@@ -322,3 +322,10 @@ the job (MO/operation/device/IMEI) and gets a sidecar JSON so the dataset is sel
 - Never print or template a camera password: use `camera.safe_main_url` and `ffmpeg.redact()`.
 - Tests must run with no cameras and no ffmpeg — capture is faked by `StubBackend` in
   `tests/conftest.py`. Run them with `python3 -m pytest`.
+
+## Parked / pending work — one list for all SAAR repos
+
+The single to-do list for every SAAR session lives in **`PENDING.md` at the root of `arunsinghal-stack/saar-seva-app`** (owner, 5 Dec 2026). Do not start a separate list in this repo.
+- Owner says "park this", "park aside" or "later" → attach `saar-seva-app` (add_repo, push), add a line under Pending (what, why, area, date, session title) and ship it with that repo's release flow (its CLAUDE.md §2).
+- Owner asks "what is pending?" → read and show that file.
+- Item built → move it to Done with the PR. Add only what the owner confirmed.
